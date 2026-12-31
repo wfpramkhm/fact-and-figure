@@ -649,7 +649,7 @@
           if (i.group && i.group !== lastGroup) {
             room(LH + PAD + rowH(i.sub, 2.2));
             const u = i.group.sameUnit ? unitShort(i.unit) : "";
-            doc.setFont(...F.bold); doc.setFontSize(FS); doc.setTextColor(...INK);
+            doc.setFont(...F.body); doc.setFontSize(FS); doc.setTextColor(...INK);
             doc.text(pdfText(i.group.name) + (u && u !== "%" ? ` (${pdfText(u)})` : ""), X(), cy + PAD / 2 + LH * 0.78);
             cy += LH + PAD;
           }
