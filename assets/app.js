@@ -626,7 +626,7 @@
         room(h); const x = X(), mid = cy + h / 2, base = cy + PAD / 2 + LH * 0.78;
         doc.setTextColor(...INK); doc.text(lines, x + indent, base);
         sparkline(i, x + NAMEW + 1, mid - 1.1 * k, 12, 2.2 * k, rgb);
-        doc.setFont(...F.bold); doc.setFontSize(FS * 1.05); doc.setTextColor(...INK);
+        doc.setFont(...F.body); doc.setFontSize(FS * 1.05); doc.setTextColor(...INK);
         doc.text(valueText(i), x + COLW - 11.2, mid + 0.85 * k, { align: "right" });
         arrow(i, x + COLW - 10.5, mid + 0.05);
         doc.setFontSize(FS * 0.95); doc.setTextColor(...SAF); doc.text(String(i.last.Year), x + COLW - 8.1, mid + 0.85 * k);
